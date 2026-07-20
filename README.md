@@ -8,4 +8,4 @@ Criar uma imagem Docker otimizada para uma aplicação Go que imprima "Full Cycl
 
 ## 📦 Como executar
 ```bash
-docker run seu-usuario/fullcycle
+docker run tavilobreno01/fullcycle
