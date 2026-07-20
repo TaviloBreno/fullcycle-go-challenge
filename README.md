@@ -1,0 +1,11 @@
+# Full Cycle Go Challenge
+
+## 🎯 Objetivo
+Criar uma imagem Docker otimizada para uma aplicação Go que imprima "Full Cycle Rocks!!" no terminal, com menos de 2MB.
+
+## 🚀 Imagem Docker
+**Link da imagem no Docker Hub:** [seu-usuario/fullcycle](https://hub.docker.com/r/seu-usuario/fullcycle)
+
+## 📦 Como executar
+```bash
+docker run seu-usuario/fullcycle
